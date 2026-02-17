@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="style.css">
+<html lang="en">
+    <head>
+        <body>
+        <meta charset="UTF-8">
+        <div class="timer-card">
+        <center><h1>Timer</h1>
+            <h2 id="time">25:00</h2>
+            <div class="buttons">
+                <button onclick="startTimer()">Start</button>
+                <button onclick="pauseTimer()">Pause</button>
+                <button onclick="resetTimer()">Reset</button>
+                <button onclick="document.getElementById('bgMusic').play()">Play Music</button>
+                <button onclick="toggleMusic(this)">Pause Music</button></center><br>
+                <p>Created by Princessnana</p>
+                </div>
+                </div>
+                <audio autoplay loop>
+  <source src="Pufino - Careful (freetouse.com).mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+<audio id="bgMusic" loop>
+  <source src="Pufino - Careful (freetouse.com).mp3" type="audio/mpeg">
+</audio>
+ </body>
+        <script src="index.js"></script>
+        
